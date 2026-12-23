@@ -1,0 +1,20 @@
+DoMatBangHienTrang/
+│
+├── settings.gradle.kts
+├── build.gradle.kts
+├── gradle.properties
+│
+├── app/
+│   ├── build.gradle.kts
+│   │
+│   └── src/main/
+│       ├── AndroidManifest.xml
+│       │
+│       └── java/com/example/domatbang/
+│           ├── PlanModel.kt
+│           ├── PlanRepository.kt
+│           └── MainActivity.kt
+│
+└── .github/
+    └── workflows/
+        └── build-apk.yml
